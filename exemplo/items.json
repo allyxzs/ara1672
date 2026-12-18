@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "name": "Emergent layer",
+      "value": 38,
+      "secondary": 18
+    },
+    {
+      "name": "Main canopy",
+      "value": 82,
+      "secondary": 34
+    },
+    {
+      "name": "Understory",
+      "value": 55,
+      "secondary": 12
+    },
+    {
+      "name": "Shrub layer",
+      "value": 44,
+      "secondary": 4
+    },
+    {
+      "name": "Forest floor",
+      "value": 28,
+      "secondary": 1
+    },
+    {
+      "name": "Pioneer clearing",
+      "value": 22,
+      "secondary": 6
+    }
+  ]
+}
